@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CT Tech Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <h1>CT Tech Store</h1>
+        <p>Creado por Cristhopher Ovalles</p>
+    </div>
+
+    <nav class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="busqueda">
+        <input type="text" id="search" placeholder="Buscar producto...">
+        <button id="searchBtn">Buscar</button>
+    </div>
+</header>
+
+<section id="inicio" class="hero">
+    <h2>Bienvenido a CT Tech Store</h2>
+    <p>Encuentra laptops, computadoras y tecnología al mejor precio.</p>
+    <button id="btnCatalogo">Ver Catálogo</button>
+</section>
+
+<section class="info">
+    <div class="card-info">
+        <h3>Envío Gratis</h3>
+        <p>Compras superiores a $500.</p>
+    </div>
+
+    <div class="card-info">
+        <h3>Garantía</h3>
+        <p>Todos nuestros productos cuentan con garantía.</p>
+    </div>
+
+    <div class="card-info">
+        <h3>Soporte</h3>
+        <p>Atención personalizada 24/7.</p>
+    </div>
+</section>
+
+<section id="productos">
+    <h2>Nuestros Productos</h2>
+
+    <div class="filtros">
+        <button class="filter-btn" data-category="all">Todos</button>
+        <button class="filter-btn" data-category="laptops">Laptops</button>
+    </div>
+
+    <section id="carrito" class="carrito">
+
+    <h2>Carrito de Compras</h2>
+
+    <div id="listaCarrito">
+
+        <p>Tu carrito está vacío.</p>
+
+    </div>
+
+    <h3>Total: $<span id="total">0</span></h3>
+
+    <button id="vaciarCarrito">
+        Vaciar carrito
+    </button>
+
+</section>
+
+    <div id="listaProductos" class="productos">
+        <!-- Los productos serán cargados desde JavaScript -->
+    </div>
+</section>
+
+<section id="ofertas">
+    <h2>Ofertas Especiales</h2>
+    <p>Aprovecha descuentos exclusivos en laptops y accesorios seleccionados.</p>
+</section>
+
+<section id="contacto">
+
+    <h2>Contáctanos</h2>
+
+    <p><strong>CT Tech Store</strong></p>
+
+    <p>Propietario: Cristhopher Ovalles</p>
+
+    <p>Teléfono: 809-729-3062</p>
+
+    <p>Email: contacto@cttechstore.com</p>
+
+    <form id="contactForm">
+
+        <input type="text" placeholder="Nombre" required>
+
+        <input type="email" placeholder="Correo electrónico" required>
+
+        <textarea placeholder="Escribe tu mensaje"></textarea>
+
+        <button type="submit">
+            Enviar
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 CT Tech Store - Creado por Cristhopher</p>
+    <p>Proyecto Final de JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
